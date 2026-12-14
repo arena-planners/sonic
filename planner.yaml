@@ -21,7 +21,7 @@ observations:
         topic: odom
 
     pedestrians:
-      type: arena_people_msgs/Pedestrians
+      type: arena_people_msgs/PedestrianFrame
       params:
         topic: arena_peds
 
